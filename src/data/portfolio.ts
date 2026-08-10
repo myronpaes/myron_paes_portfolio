@@ -80,20 +80,20 @@ export const aboutParagraphs: string[] = [
 
 export const skillGroups = [
   {
-    title: 'Product Tools & Methodologies',
-    skills: ['Agile & Scrum', 'Jira', 'Figma', 'Google Analytics', 'AI Literacy'],
+    title: 'Product Management',
+    skills: ['Product Discovery', 'Jira', 'Figma and Replit', 'Agile & Scrum', 'AI Literacy'],
   },
   {
-    title: 'Advanced Marketing Practices',
-    skills: ['A/B Testing', 'Positioning', 'User Segmentation', 'Sentiment Analysis'],
+    title: 'Marketing Analytics',
+    skills: ['A/B Testing', 'Go-to-Market', 'Positioning', 'User Segmentation', 'User Stories', 'Sentiment Analysis'],
+  },
+  {
+    title: 'Subject-Area Skills',
+    skills: ['Retail/E-commerce Management', 'Gamification', 'Media Marketing', 'Mobile Development'],
   },
   {
     title: 'Technical Skills',
     skills: ['Python (NumPy, Pandas, Scikit, PyTorch)', 'Java & C++', 'Excel & Data Visualization'],
-  },
-  {
-    title: 'Data Science Methods',
-    skills: ['Neural Networks', 'Regression', 'NLP', 'KNN', 'Random Forest', 'Feature Engineering'],
   },
 ]
 
@@ -115,8 +115,8 @@ export const hobbies = [
       "For the hours of engagement that a movie provides, a quality book provides weeks!",
     image:
       'https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400&h=480&fit=crop&auto=format',
-    link: 'https://www.goodreads.com',
-    linkLabel: 'GoodReads Profile Coming Soon!',
+    link: 'https://www.goodreads.com/review/list/182319367-myron-paes?ref=nav_mybooks&tag=favorites&utf8=%E2%9C%93',
+    linkLabel: 'View GoodReads Shelf!',
     rotation: 1.5,
   },
   {
@@ -136,7 +136,7 @@ export const hobbies = [
     image:
       'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=480&fit=crop&auto=format',
     link: 'https://boxd.it/W7Mcw',
-    linkLabel: 'Letterboxd Profile Coming Soon!',
+    linkLabel: 'View Letterboxd!',
     rotation: 2,
   },
 ]
