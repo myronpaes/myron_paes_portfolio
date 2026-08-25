@@ -7,9 +7,10 @@ const fiveBelow: ExpItem = {
   location: 'Philadelphia, PA',
   type: 'Internship',
   bullets: [
-    'Driving NPD and GtM strategy for a mobile Treasure Hunt gamification initiative, engaging over 2 million app users.',
-    'Independently directing product ideation and strategy to augment digital consumer conversion by a projected 8%.',
-    'Facilitating technical execution via direct cross-functional collaboration to push an estimated ~10% MAU increase.',
+    'Deepened engagement and retention for 2 million mobile users by driving product/GtM strategy for Treasure Hunt gamification feature.',
+    'Generated a projected 10% digital consumer conversion increase by directing product ideation and business strategy.',
+    'Improved retention via estimated 10% MAU growth, leveraging cross-functional collaboration and AI workflows.',
+    'Formally defined project requirements and feature prioritization through rigorous documentation (e.g., PRD).',
   ],
   gallery: [
     '/assets/gallery/5B/5b_logo.webp',

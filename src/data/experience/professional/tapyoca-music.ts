@@ -7,8 +7,10 @@ const tapyocaMusic: ExpItem = {
   location: 'Newark, NJ',
   type: 'Startup',
   bullets: [
-    'Spearheaded marketing campaigns to maximize retention for clients, including Grammy-nominated rapper Money B.',
-    'Allocated inventory and coordinated distribution for a comprehensive $250,000 World Cup music activation in New York.',
+    'Spearheaded marketing campaigns to maximize client retention of 15 artists, including Grammy-nominated rapper Money B.',
+    'Owned comprehensive $250,000 NJ/NY World Cup activation by coordinating local partnerships, events, and distribution.',
+    'Led a startup team of 25, augmenting team velocity by 25% through project loop optimization and fragmentation resolution.',
+    'Validated project fit by conducting 40 customer discovery interviews, graduating from the 2025 NSF I-Corps cohort.',
   ],
   gallery: [
     '/assets/gallery/tapyoca/tapyoca_logo.webp',

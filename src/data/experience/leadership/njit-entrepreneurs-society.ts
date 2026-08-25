@@ -7,8 +7,8 @@ const njitEntrepreneursSociety: ExpItem = {
   location: 'Newark, NJ',
   type: 'Leadership',
   bullets: [
-    'Primary stakeholder governing ~$10,000 of executive funding towards the engagement of over 600 multidisciplinary students.',
-    'Executing large-scale student event organization, hosting prestigious speakers from The New York Times, AT&T, and Workday.',
+    'Engaging over 600 multidisciplinary members by governing ~$10,000 of executive funding towards entrepreneurial activities.',
+    'Executing large-scale student event organization for 2000 attendees, hosting speakers from The New York Times and AT&T.',
   ],
   gallery: [
     '/assets/gallery/es/NJIT_entrepreneur.webp',
