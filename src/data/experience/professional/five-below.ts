@@ -7,10 +7,10 @@ const fiveBelow: ExpItem = {
   location: 'Philadelphia, PA',
   type: 'Internship',
   bullets: [
-    'Deepened engagement and retention for 2 million mobile users by driving product/GtM strategy for Treasure Hunt gamification feature.',
-    'Generated a projected 10% digital consumer conversion increase by directing product ideation and business strategy.',
-    'Improved retention via estimated 10% MAU growth, leveraging cross-functional collaboration and AI workflows.',
-    'Formally defined project requirements and feature prioritization through rigorous documentation (e.g., PRD).',
+    'Deepened engagement for 2 million mobile app users by driving product/go-to-market strategy for Treasure Hunt gamification.',
+    'Generated a projected 10% eCommerce customer conversion increase by directing product ideation and business strategy.',
+    'Improved retention via estimated 10% MAU growth, leveraging social leaderboard and loyalty reward integrations.',
+    'Facilitated 2-month User Acceptance Testing for mobile app refresh through cross-functional collaboration and AI workflows.',
   ],
   gallery: [
     '/assets/gallery/5B/5b_logo.webp',
