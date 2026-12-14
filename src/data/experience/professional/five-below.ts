@@ -8,7 +8,7 @@ const fiveBelow: ExpItem = {
   type: 'Internship',
   bullets: [
     'Deepened engagement for 2 million mobile app users by driving product/go-to-market strategy for Treasure Hunt gamification.',
-    'Generated a projected 10% eCommerce customer conversion increase by directing product ideation and business strategy.',
+    'Generated a projected 10% increase in eCommerce conversion by directing product ideation and business strategy.',
     'Improved retention via estimated 10% MAU growth, leveraging social leaderboard and loyalty reward integrations.',
     'Facilitated 2-month User Acceptance Testing for mobile app refresh through cross-functional collaboration and AI workflows.',
   ],
