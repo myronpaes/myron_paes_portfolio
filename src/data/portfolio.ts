@@ -132,7 +132,7 @@ export const hobbies = [
   {
     title: 'Media',
     description:
-      "I love media capturing nuance and leveraging all sensory inputs, further augmenting the beauty of books!",
+      "I love media capturing nuance and stimulating all senses, enhancing the beauty of a written story!",
     image:
       'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=480&fit=crop&auto=format',
     link: 'https://boxd.it/W7Mcw',
