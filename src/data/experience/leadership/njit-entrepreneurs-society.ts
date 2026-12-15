@@ -8,7 +8,7 @@ const njitEntrepreneursSociety: ExpItem = {
   type: 'Leadership',
   bullets: [
     'Engaging over 600 multidisciplinary members by governing ~$30,000 of executive funding towards entrepreneurial activities.',
-    'Executing large-scale student event organization for 2000 attendees, including speakers from The New York Times and AT&T.',
+    'Executing large-scale student event organization for 2,000 attendees, including speakers from The New York Times and AT&T.',
     'Marketing entrepreneurial resources and events to 1,200 total followers on Instagram/Linkedin through contemporary shorts.'
   ],
   gallery: [

@@ -81,11 +81,11 @@ export const aboutParagraphs: string[] = [
 export const skillGroups = [
   {
     title: 'Product Management',
-    skills: ['Product Discovery', 'Jira', 'Figma and Replit', 'Agile & Scrum', 'AI Literacy'],
+    skills: ['User Stories / Discovery', 'Jira', 'Figma and Replit', 'Agile / Scrum', 'AI Development'],
   },
   {
-    title: 'Marketing Analytics',
-    skills: ['A/B Testing', 'Go-to-Market', 'Positioning', 'User Segmentation', 'User Stories', 'Sentiment Analysis'],
+    title: 'Marketing',
+    skills: ['Product Strategy', 'A/B Testing', 'Go-to-Market', 'CRM (Salesforce)', 'Google Analytics'],
   },
   {
     title: 'Subject-Area Skills',
@@ -93,7 +93,7 @@ export const skillGroups = [
   },
   {
     title: 'Technical Skills',
-    skills: ['Python (NumPy, Pandas, Scikit, PyTorch)', 'Java & C++', 'Excel & Data Visualization'],
+    skills: ['Python (NumPy, Pandas, Scikit, PyTorch)', 'AI/ML', 'Excel', 'SQL'],
   },
 ]
 
